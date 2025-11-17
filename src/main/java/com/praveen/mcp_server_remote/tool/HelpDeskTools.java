@@ -1,12 +1,10 @@
-package com.praveen.mcp_server_stdio.tool;
+package com.praveen.mcp_server_remote.tool;
 
-import com.praveen.mcp_server_stdio.entity.HelpDeskTicket;
-import com.praveen.mcp_server_stdio.model.TicketRequest;
-import com.praveen.mcp_server_stdio.service.HelpDeskTicketService;
-import lombok.NoArgsConstructor;
+import com.praveen.mcp_server_remote.entity.HelpDeskTicket;
+import com.praveen.mcp_server_remote.model.TicketRequest;
+import com.praveen.mcp_server_remote.service.HelpDeskTicketService;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.springframework.ai.chat.model.ToolContext;
 import org.springframework.ai.tool.annotation.Tool;
 import org.springframework.ai.tool.annotation.ToolParam;
 import org.springframework.stereotype.Component;

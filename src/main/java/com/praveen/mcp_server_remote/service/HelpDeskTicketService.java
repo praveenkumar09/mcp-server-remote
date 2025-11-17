@@ -1,8 +1,8 @@
-package com.praveen.mcp_server_stdio.service;
+package com.praveen.mcp_server_remote.service;
 
-import com.praveen.mcp_server_stdio.entity.HelpDeskTicket;
-import com.praveen.mcp_server_stdio.model.TicketRequest;
-import com.praveen.mcp_server_stdio.repository.HelpDeskTicketRepository;
+import com.praveen.mcp_server_remote.entity.HelpDeskTicket;
+import com.praveen.mcp_server_remote.model.TicketRequest;
+import com.praveen.mcp_server_remote.repository.HelpDeskTicketRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

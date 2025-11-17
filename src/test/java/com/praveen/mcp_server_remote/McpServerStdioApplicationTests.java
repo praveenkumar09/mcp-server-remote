@@ -1,4 +1,4 @@
-package com.praveen.mcp_server_stdio;
+package com.praveen.mcp_server_remote;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

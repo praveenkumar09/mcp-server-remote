@@ -1,6 +1,6 @@
-package com.praveen.mcp_server_stdio.config;
+package com.praveen.mcp_server_remote.config;
 
-import com.praveen.mcp_server_stdio.tool.HelpDeskTools;
+import com.praveen.mcp_server_remote.tool.HelpDeskTools;
 import org.springframework.ai.support.ToolCallbacks;
 import org.springframework.ai.tool.ToolCallback;
 import org.springframework.context.annotation.Bean;

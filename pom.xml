@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.praveen</groupId>
-	<artifactId>mcp-server-stdio</artifactId>
+	<artifactId>mcp-server-remote</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>mcp-server-stdio</name>
+	<name>mcp-server-remote</name>
 	<description>MCP server demo with spring AI</description>
 	<url/>
 	<licenses>

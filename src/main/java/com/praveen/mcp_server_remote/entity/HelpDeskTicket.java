@@ -1,4 +1,4 @@
-package com.praveen.mcp_server_stdio.entity;
+package com.praveen.mcp_server_remote.entity;
 
 import jakarta.persistence.*;
 import lombok.*;

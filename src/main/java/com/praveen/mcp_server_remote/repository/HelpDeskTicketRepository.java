@@ -1,6 +1,6 @@
-package com.praveen.mcp_server_stdio.repository;
+package com.praveen.mcp_server_remote.repository;
 
-import com.praveen.mcp_server_stdio.entity.HelpDeskTicket;
+import com.praveen.mcp_server_remote.entity.HelpDeskTicket;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;
